@@ -1,0 +1,9 @@
+Floor profile: 32 exact 3-row ranks; 48 coordinate recurrence tests at n=1..8
+Exact 2,5 and finite-field primitive checks: 96 cleared rows; 60 row-prime divisibility certificates
+Six endpoint quadratures at n=1,2: relative errors below 1e-130
+SHA256 of exact integer rows: 1f1d05fd7931f82b84b061ccd3c9f567144e09891abc2bfc549fbdc615fd6856
+Eight auxiliary-factor rank controls, including repeated roots
+Ceiling bridge: 12 exact 3-row ranks; 48 coordinate recurrence tests at n=1..8
+Exact 2,5 and finite-field primitive checks: 36 cleared rows; 39 row-prime divisibility certificates
+Six endpoint quadratures at n=1,2: relative errors below 1e-130
+SHA256 of exact integer rows: 217290cde4850b5a887fc1a6fa152d7c371bb9b77b59e3fcf67a52ad67c5cf1a

@@ -1,0 +1,13 @@
+(25, 32, 40) log peak/n > -911/1000 verified -0.909947
+(125, 128, 160) log peak/n > -717/1000 verified -0.715194
+(100, 125, 128) log peak/n > -751/1000 verified -0.749128
+(16, 25, 32) log peak/n > -91/500 verified -0.180476
+log lcm(1,...,n) > .921 n for n >= 2^20
+reciprocal bounds hold for all degrees d and nonzero endpoint coefficients
+four sample families: 24 exact rational integrations, 12 Sturm profiles, 8 independent 105-digit quadratures passed
+All smooth triples covered except two reciprocal pairs: [(2, 4, 5), (4, 5, 8), (4, 5, 10), (5, 8, 10)]
+All covered independent primitive triples: cleared peak > exp(.007*s), s>=2^20.
+positive-root coefficient/peak obstruction (2, 4, 5) exponent 101/10 margin > 2.14193
+positive-root coefficient/peak obstruction (4, 5, 10) exponent 101/10 margin > 0.01399
+positive-root coefficient/peak obstruction (4, 5, 8) exponent 307/50 margin > 0.35187
+positive-root coefficient/peak obstruction (5, 8, 10) exponent 307/50 margin > 0.0065

@@ -1,0 +1,3 @@
+block 7: prime tests 5271, joint deletions 866 (claimed (5271, 866)), removable but missed by the support test 0, support test wrong 0  [3834 s]
+block 6: prime tests 4587, joint deletions 755 (claimed (4587, 755)), removable but missed by the support test 0, support test wrong 0  [6023 s]
+block 4: prime tests 3184, joint deletions 525 (claimed (3184, 525)), removable but missed by the support test 0, support test wrong 0  [6493 s]

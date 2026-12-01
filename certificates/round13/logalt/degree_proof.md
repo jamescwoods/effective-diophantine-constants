@@ -1,0 +1,25 @@
+# Uniform four-prime obstruction at every numerator degree
+
+In the reflected S=70 integral of Round 12, take any nonzero integer numerator N(t) of degree D, with every root in [0,49], normalized pole exponent n, degree ratio d=D/n, and full least-common-multiple clearing. Use the same four prime-content normalizers and the paired absolute Cauchy estimator, allowing reoptimization of the radius. The resulting linear-form exponent cannot reach 4.097 for **any** d. At d≤1 or d≥3 the full-lcm physical profile cannot even decay exponentially. All degrees and numbers of factors are unrestricted. The conclusion is about these specified estimates and does not preclude prime deletion or oscillatory coefficient bounds.
+
+Here and below rates per n ignore bounded pole-order and rounding changes by taking multiples of the common weight denominator. The normalized full-lcm charge in natural logarithms is L=max(1,2d−2), as the pole primitives have length n and the polynomial part has length 2D−2n+O(1) in x. For fixed positive mass n this uses the prime number theorem's leading coefficient 1 only as an optimistic limiting charge. For finite effective no-go, the same results follow with L replaced by (1−10^{-6})L for all sufficiently large n from Broadbent et al., Appendix B Table 8 at log x≥30 (|ψ(x)/x−1|≤2.87549×10^{-7}); rounding either lcm endpoint down by two adds at most a vanishing 2/n change of rate. All margins accommodate this change. This is a model barrier; no effective irrationality theorem imports a PNT asymptotic.
+
+Write A=58800 and C equal to the least termwise four-prime normalizer of N. Define Q(u)=C A^(−n)(49+u)^D N(1225−A/(49+u)). The four Gauss contents imply precisely that C [s^j]N(1225+s) is divisible by A^(n−j) for j<n, so Q is integral. Conversely, using integrality of CN in the inverse substitution gives v_p([y^j]Q(−49+y))+j h_p≥(D−n)h_p at every p with h_p=v_p(A). The Gauss content, a concave function of the scale between 0 and h_p, thus has E_p(s;Q)≥s(D−n) for all integer 0≤s≤h_p. These two algebraic statements use no degree restriction. The transformation takes every numerator root to [−1,1].
+
+Before the lcm, the physical log profile U is n⁻¹ log max |Q(x)|/(49+x)^(D−n) on [−1,1]. The Cauchy log profile B is n⁻¹ log(|Q(−49−v)|/v^(D−n)) for some v>0, by the same transformation. A linear exponent μ requires B+μU+(1+μ)L≤0, provided L+U<0. Allowing all v>0 only makes this condition easier to satisfy.
+
+The eight-polynomial finite dual in floor_sharp.json supplies a test probability σ, eight nonnegative resultant weights λ_F and nonnegative local credits η_(p,s). The Round 12 resultant argument is reused unchanged: factoring off all powers of the eight tests and summing the local resultant inequalities gives, for a general common per-root archimedean price function c(r)=(2/3)log((49+r)/48),
+the lower contribution dβ+(d−1)Z, where Z=∑η_(p,s) s log p. The latter comes from E_p(s;Q)≥ns(d−1). More explicitly, with ν the full normalized root measure, leading coefficient a_Q and potential Uσ, the numerical dual yields
+
+    (1+μ) log|a_Q|/n + ∫ [μUσ(r)+c(r)] dν(r) ≥ dβ+(d−1)Z.
+
+The residual requirement is μUσ(r)+c(r)−∑λ_F log|F(r)|≥β on every rank bin, and deg(F)β≤(1+μ)log lc(F)+∑_{r:F(r)=0}(μUσ(r)+c(r))−∑η E_p(s;F) log p on each test polynomial. The integrality of their nonzero resultants after all common factors are peeled proves the displayed inequality. interval_dual.py replays these exact directed checks, with the archived 8192-bin witness. The proof of the local resultant inequality is the banked Round 12 one. Let Γ=∫log(49+x)dσ(x); the verifier bounds it upwards on each interval of σ.
+
+For d≥1, log(49+r+v)−(1−1/d)log v is at least log(49+r)/d+log d−(1−1/d)log(d−1), by minimizing over v>0; take the continuous limit at d=1. Replacing log((49+r)/48)/d by the dual's c(r) loses at most max(0,2d/3−1) log(50/48) after integrating mass d. Lower bound U by integrating its pointwise logarithm against σ. The two preceding inequalities give
+
+    B+μU+(1+μ)L ≥ (1+μ)L+log48+d log d−(d−1)log(d−1)
+      −max(0,2d/3−1)log(50/48)+dβ+(d−1)(Z−μΓ).
+
+This lower bound is concave on each of [1,3/2] and [3/2,3]: its only nonlinear term has second derivative −1/[d(d−1)]. Thus its minimum is attained at one of 1,3/2,3. At μ=4.097 the exact directed margins there are >4.28970473, >0.00074421 and >0.47449814 respectively, rounded down. Even paying the finite relative lcm loss 10^(−6) above changes the three margins by less than 0.000021. 
+
+For d≤1, C|N(1225)|≥A^n by the j=0 divisibility and N(1225)≠0. The effective leading coefficient cost is therefore at least log A−d log 1225. The arcsine mean of log|t−r| on [0,49] is log(49/4) for each root, so L+U≥1+log48−d log100≥0.26603. For d≥3 discard the leading coefficient, which is at least one, to get L+U≥2d−2+d log(49/4)−log1225, exceeding 4.40588 at d=3 and increasing. For the arcsine identity set t=49(1+cos θ)/2 and integrate the two linear factors in e^(iθ) over the unit circle. These two cases complete the degree-uniform proof.

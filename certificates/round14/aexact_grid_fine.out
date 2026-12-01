@@ -1,0 +1,15 @@
+unresolved 11 12 12 23
+unresolved 12 13 13 25
+unresolved 13 14 14 27
+unresolved 23 25 25 48
+unresolved 25 27 27 52
+unresolved 27 29 29 56
+threshold 4052932/1000000 candidates 1936769 unresolved 6
+stages none, 4, 8, 32, 128, 512, 2048, 8192: 1602106 327202 6083 1304 33 20 11 4
+refined (11, 12, 12, 23) slack in 1e-12 units 14702211 score interval in 1e-9 units 4052938481 4052938483
+refined (12, 13, 13, 25) slack in 1e-12 units 679448533 score interval in 1e-9 units 4053255398 4053255399
+refined (13, 14, 14, 27) slack in 1e-12 units 5553 score interval in 1e-9 units 4052931482 4052931483
+refined (23, 25, 25, 48) slack in 1e-12 units 575190948 score interval in 1e-9 units 4053205564 4053205565
+refined (25, 27, 27, 52) slack in 1e-12 units 476930716 score interval in 1e-9 units 4053158943 4053158944
+refined (27, 29, 29, 56) slack in 1e-12 units 1081761144 score interval in 1e-9 units 4053447833 4053447834
+Confirmed ideal score > 4.05293148 throughout finite weight box; (13,14,14;27) is its unique minimizer.

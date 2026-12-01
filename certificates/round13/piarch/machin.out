@@ -1,0 +1,5 @@
+P=5, w=(1,2), real critical roots 1, log saddle magnitudes sorted by real part: 3.33194399, -1.17454394
+P=13, w=(7,4), real critical roots 1, log saddle magnitudes sorted by real part: 4.44547145, 1.40748360
+P=17, w=(7,6), real critical roots 1, log saddle magnitudes sorted by real part: 4.88632570, 1.32240490
+P=25, w=(17,6), real critical roots 1, log saddle magnitudes sorted by real part: 5.17384226, 2.72610975
+P=29, w=(1,12), real critical roots 3, log saddle magnitudes sorted by real part: -0.99925762, 0.69985176, 5.69834219

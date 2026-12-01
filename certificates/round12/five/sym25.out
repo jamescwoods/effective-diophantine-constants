@@ -1,0 +1,9 @@
+integral control n 1 (Q,J1,J2) -26660 5949 12531 nonzero extrema 2
+integral control n 3 (Q,J1,J2) -1036021880940000 231181601752179 486934044019821 nonzero extrema 2
+integral control n 5 (Q,J1,J2) -75082598949738253356000000 16754197771545149452691448 35289093999579031699908552 nonzero extrema 2
+quadrature for n=1: relative discrepancy < 1e-130 on both intervals
+S=18 three exact endpoint-removal constraints, dual grid 128 intervals 94 scaled lower bound (1e-9) -131586200
+exception 18 (9, 10, 12) profile exponent lower bound 262/5 boxes 37 deepest bisection 17 smallest weighted lower bound/Q (scaled floor, 1e-9) 69437
+exception 234 (117, 130, 144) profile exponent lower bound 17021/1000 boxes 40 deepest bisection 22 smallest weighted lower bound/Q (scaled floor, 1e-9) 116779834
+exception 342 (171, 190, 192) profile exponent lower bound 3581/100 boxes 32 deepest bisection 24 smallest weighted lower bound/Q (scaled floor, 1e-9) 906649
+all primitive pure triples with S <= 3000 : 4360 no exponential decay: 4357 three-half-degree pole test failures: 1 deepest bisection: 24 minimum no-decay bound (scaled floor, 1e-9): 4488196

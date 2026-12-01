@@ -1,0 +1,8 @@
+Continuous Mellin profile < −9.6168819473; positive coefficient rate <20.070258138.
+Sturm: two positive trigonometric roots, only the root near 1.29414001248 has angle sum 2π.
+Finite prime interval mass/n > 4.995102335109
+Large-n coefficient growth E,C; form exponent upper 8.305131462851 21.382008622449 2.574553902980
+n 1 deletion 15 leading cleared pair 848662080 588247728
+n 3 deletion 12155 leading cleared pair 13542673843856341127070167040 9387066192111939873181503168
+n 5 deletion 2800733 leading cleared pair 1491295067323650306567454970504819510776737792000 1033686971298342035208300271160817989912493944640
+All n=1,…,10 arithmetic and separated jets pass. Mellin quadrature relative error < 10^-105.

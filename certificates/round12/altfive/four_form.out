@@ -1,0 +1,11 @@
+stationary boxes 13 upper log2 profiles in 1e-9 units [-1977663280, -1958397773, -1959489354, -1958788315, -1958397807, -1963185430, -1958397856, -1966990449, -1958397800, -1958594977, -1961370455, -1961175330, -1958397832]
+all H: delta 1/8000 K 20874 mu ceiling 14.54871251
+all H: delta 1/100000 K 1144861 mu ceiling 14.54371009
+all H: delta 1/1000000 K 11630180 mu ceiling 14.54331874
+all H: delta 1/3000000 K 36318061 mu ceiling 14.54328975
+all H: delta 1/40000000 K 2013878546 mu ceiling 14.54327634
+tail log2(log2 height) 23 delta 1/7500 K -840 mu ceiling 14.54907513 effective exponent 14.54907513
+tail log2(log2 height) 24 delta 1/10500 K 2906 mu ceiling 14.54741758 effective exponent 14.54759079
+n 1 48 exact primitives/replay; n=1 integrates independently to 105 digits
+n 3 48 exact primitives/replay; n=1 integrates independently to 105 digits
+n 5 48 exact primitives/replay; n=1 integrates independently to 105 digits

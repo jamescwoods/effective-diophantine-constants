@@ -1,0 +1,7 @@
+p 5 roots [0, 1, 2] inputs 125 all exact 10 insufficient one fewer moment [1, 2, 3]
+p 7 roots [0, 1, 2, 3] inputs 2401 all exact 35 insufficient one fewer moment [1, 4, 4, 1]
+p 11 roots [0, 25, 49, 1225] inputs 14641 all exact 330 insufficient one fewer moment [1, 1, 5, 4]
+p 7 roots [0, 36, 40, 45, 48] inputs 16807 all exact 21 insufficient one fewer moment None
+p 11 roots [0, 36, 40, 45, 48] inputs 161051 all exact 462 insufficient one fewer moment [1, 6, 2, 4, 2]
+E<0 alone fails for (4, 2, 3, 1, 2, 11) 2pE -3 j=2 rational part -1155138547772822027596245875/45416448
+square in lcm 13 395 largest ramification in rational rows 1

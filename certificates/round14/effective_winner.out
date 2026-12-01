@@ -1,0 +1,19 @@
+Sturm counted 52 interior extrema; upper natural logs of physical maxima per Bn -14635769463 -13618403412 -13594674124 -13587037304 -13584828224 -13581874306 -13584361571 -13585964916 -13584598484 -13581874448 -13583685389 -13586057775 -13589176237 -13581875617 -13581875626 -13638780866 -13582576282 -13582678175 -13581875057 -13583641585 -13581921287 -13581874234 -13582032678 -13581875990 -13581876027 -13581909833 -13592862478 -13599815835 -13595531236 -13603452262 -13629914013 -13581875163 -13612165861 -13589748336 -13581874099 -13581885513 -13581874929 -13581875307 -13581876219 -13595427040 -13587234337 -13605559620 -13642910532 -13639161444 -13581875500 -13581875518 -13581896000 -13581874425 -13581874833 -13582051496 -13582669901 -13584918063 /1e10; coefficient 41985671459 /1e10; endpoint cost 1 /1e10
+positive chamber mass > 64579 /1e20; global effective exponent ceil(1e12 mu) = 14513540402276 loss < 2^ 99 exact loss 594207025229280545989659079925
+raw no-deletion exponent ceil(1e12 mu) = 14513540402276 loss K 255674994
+moderate all-height (new global psi 1+1/8000 with +824) 14518955360 /1e9, K 26778
+standalone all-height 14513972690 /1e9, K 502743
+optimal prefactor 23 sieve denominator 7000 K 1015 raw slope 14519729353 /1e9, endpoint exponent 14519850351 /1e9
+optimal prefactor 24 sieve denominator 9500 K 1240 raw slope 14518099983 /1e9, endpoint exponent 14518173893 /1e9
+n 1 independent 96-point composite Gauss–Legendre, relative digits capped 139 136
+n 1 cutoff 104 rank 4 all deleted []
+n 2 independent 96-point composite Gauss–Legendre, relative digits capped 139 136
+n 2 cutoff 104 rank 4 all deleted []
+n 3 cutoff 106 rank 4 all deleted []
+n 4 cutoff 106 rank 4 all deleted []
+n 5 cutoff 106 rank 4 all deleted []
+n 6 cutoff 108 rank 4 all deleted []
+n 7 cutoff 108 rank 4 all deleted []
+n 8 cutoff 109 rank 4 all deleted []
+128 rational entries SHA256 a720b05eff32a3784f97ff02ca6794919fe89a0d3fff5de3fdb03b44086f4b08
+positive deletion witness n,p,residual degree, threshold, cutoff>=p^2: 10813604100 1009 511 759

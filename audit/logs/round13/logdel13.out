@@ -1,0 +1,14 @@
+B=23: 11 chambers per period; total length 2.886364; first chamber starts at 23/12
+   criterion E(N/p)<0 (+10 exclusions) implies the support-gap test at j=0,1,2: 16553 (n,p) pairs, n<=400, no failure; of these 515 have p^2 inside the lcm range
+   n=1..8: 24 exact rows cleared by 70*2^((4B-7b)n)*lcm(1..(B+1)n+3); rank 3 at every n; 9 admitted primes all truly deletable (C0/Phi clears all 9 values); 0 further primes deletable in fact but not admitted; p^2-in-range deletions: []; quadrature agrees to >100 digits at n=1,2 and >35 digits at n=3,4  [13 s]
+   p^2 | lcm cases with p admitted, n <= 80: 22 pairs (first [(27, 19), (32, 19), (39, 29), (44, 29)]); Cartier coefficients tested 6513, nonzero 0; control: 40 of 40 non-admitted (n,p) show a nonzero coefficient
+B=25: 12 chambers per period; total length 3.115385; first chamber starts at 25/13
+   criterion E(N/p)<0 (+10 exclusions) implies the support-gap test at j=0,1,2: 16942 (n,p) pairs, n<=400, no failure; of these 600 have p^2 inside the lcm range
+   n=1..8: 24 exact rows cleared by 70*2^((4B-7b)n)*lcm(1..(B+1)n+3); rank 3 at every n; 8 admitted primes all truly deletable (C0/Phi clears all 9 values); 7 further primes deletable in fact but not admitted; p^2-in-range deletions: [(6, 11)]; quadrature agrees to >100 digits at n=1,2 and >35 digits at n=3,4  [84 s]
+   p^2 | lcm cases with p admitted, n <= 80: 46 pairs (first [(6, 11), (17, 11), (21, 17), (22, 19)]); Cartier coefficients tested 17871, nonzero 0; control: 40 of 40 non-admitted (n,p) show a nonzero coefficient
+      exact: B=25 n=6 p=11, v_p(lcm)=2: all nine cleared values still divisible by p: True
+B=27: 13 chambers per period; total length 3.384615; first chamber starts at 27/14
+   criterion E(N/p)<0 (+10 exclusions) implies the support-gap test at j=0,1,2: 17436 (n,p) pairs, n<=400, no failure; of these 708 have p^2 inside the lcm range
+   n=1..8: 24 exact rows cleared by 70*2^((4B-7b)n)*lcm(1..(B+1)n+3); rank 3 at every n; 10 admitted primes all truly deletable (C0/Phi clears all 9 values); 0 further primes deletable in fact but not admitted; p^2-in-range deletions: []; quadrature agrees to >100 digits at n=1,2 and >35 digits at n=3,4  [202 s]
+   p^2 | lcm cases with p admitted, n <= 80: 53 pairs (first [(14, 19), (15, 11), (22, 17), (26, 11)]); Cartier coefficients tested 20910, nonzero 0; control: 40 of 40 non-admitted (n,p) show a nonzero coefficient
+done

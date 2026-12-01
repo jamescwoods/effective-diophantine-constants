@@ -1,0 +1,9 @@
+rounded 1 A,B1,B2;N 14 15 15 27 cutoff 37 primes [] rank 3
+rounded 2 A,B1,B2;N 27 29 29 54 cutoff 65 primes [29] rank 3
+rounded 3 A,B1,B2;N 40 43 43 81 cutoff 93 primes [41, 43] rank 3
+rounded 4 A,B1,B2;N 53 57 57 108 cutoff 121 primes [19] rank 3
+rounded 5 A,B1,B2;N 66 71 71 135 cutoff 149 primes [17, 23, 71] rank 3
+rounded 6 A,B1,B2;N 79 85 85 162 cutoff 177 primes [17, 41, 83] rank 3
+rounded 7 A,B1,B2;N 92 99 99 189 cutoff 205 primes [19, 97] rank 3
+rounded 8 A,B1,B2;N 105 113 113 216 cutoff 233 primes [37, 109, 113] rank 3
+rounded 24 exact rows sha256 f5b1323d12f7f24e917cc77ff8d4aab81c2345a41df5a0f645a281440d7747c6 12 quadratures <= 10^ -146

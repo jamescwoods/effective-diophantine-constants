@@ -1,0 +1,23 @@
+B=23: my U = 3.86199034281 (table 3.861990342), my V = 6.74796015509 (table 6.747960156)  ok
+B=25: my U = 3.87215707633 (table 3.872157076), my V = 6.72751809781 (table 6.727518098)  ok
+B=27: my U = 3.88080048424 (table 3.880800484), my V = 6.7101000181 (table 6.710100019)  ok
+B=23: all 680 bands lie inside my deletion windows; band mass 0.06300616 of the 421-period mass 0.06307393 ; my tail slope for N >= 2^42: 0.98051224 (claimed .98051224)
+B=25: all 680 bands lie inside my deletion windows; band mass 0.05941874 of the 421-period mass 0.05948734 ; my tail slope for N >= 2^42: 0.98062147 (claimed .98062147)
+B=27: all 680 bands lie inside my deletion windows; band mass 0.05654186 of the 421-period mass 0.05661174 ; my tail slope for N >= 2^42: 0.98053542 (claimed .98053542)
+sieve: 28192750 primes below 2^29  [23 s]
+B=23: 41764 of the 109292 samples with N < 514501283 tested against my sieve: violations (their bound below the true cost) 0 ; smallest [their c - my cost] = 11.905 nats at N = 69, largest 7388.951 at N = 475014400 (2 ln(3N+3) = 42.2 there)  [59 s]
+B=25: 41444 of the 108331 samples with N < 516222023 tested against my sieve: violations (their bound below the true cost) 0 ; smallest [their c - my cost] = 11.544 nats at N = 50, largest 7377.504 at N = 477312000 (2 ln(3N+3) = 42.2 there)  [91 s]
+B=27: 41148 of the 107442 samples with N < 517696943 tested against my sieve: violations (their bound below the true cost) 0 ; smallest [their c - my cost] = 10.396 nats at N = 27, largest 7423.750 at N = 515496960 (2 ln(3N+3) = 42.3 there)  [124 s]
+my join: 650901 usable points, 371315 envelope advances up to the analytic cut (claimed 650901 / 371352); tail slope 4.053352878 (claimed 4.053352879), tail K 363 (claimed 363)  [135 s]
+   slope 4.05445: my K = 8725 (claimed 8725) ok
+   slope 4.05440: my K = 8846 (claimed 8846) ok
+   slope 4.05430: my K = 10188 (claimed 10188) ok
+   slope 4.05412: my K = 12751 (claimed 12751) ok
+   slope 4.05400: my K = 14459 (claimed 14459) ok
+   slope 4.05390: my K = 18239 (claimed 18239) ok
+   slope 4.05380: my K = 25012 (claimed 25012) ok
+   slope 4.05370: my K = 158545 (claimed 158545) ok
+   slope 4.05360: my K = 162092188 (claimed 162092197) ok
+   optimal prefactor natural |q ln3 - p|: my exponent 4.054540717 (claimed 4.054540717) ok ; finite worst at log2 denominator 17756239 ; tail value 4.053352878
+   optimal prefactor ratio |k ln2 - m ln3|: my exponent 4.054323764 (claimed 4.054323765) ok ; finite worst at log2 denominator 35457263 ; tail value 4.053352878
+[153 s]

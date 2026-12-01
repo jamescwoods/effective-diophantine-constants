@@ -1,0 +1,5 @@
+(2, 4, 5) dyadic box counts [1, 8, 56, 200, 240, 8] passed 253 outside 196 minimum accepted lower bound in 1e-8 units 13441548
+(4, 5, 10) dyadic box counts [1, 8, 40, 168, 440, 232] passed 717 outside 61 minimum accepted lower bound in 1e-8 units 12385713
+(4, 5, 8) dyadic box counts [1, 8, 56, 200, 480, 912, 1368, 1312, 1120, 592] passed 3235 outside 2058 minimum accepted lower bound in 1e-8 units 12002670
+(5, 8, 10) dyadic box counts [1, 8, 48, 200, 520, 1080, 1712, 1976, 1600, 1000, 632, 152] passed 6654 outside 1159 minimum accepted lower bound in 1e-8 units 12001198
+exact reciprocal, endpoint, derivative and degree-boundary checks 1920

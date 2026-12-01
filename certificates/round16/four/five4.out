@@ -1,0 +1,21 @@
+log transform det 1 sum |inverse| 77
+Sturm counted 42 interior extrema; upper natural logs of physical maxima per Bn -11702171834 -10609956403 -10699563364 -10586710932 -10591504932 -10586711160 -10588503773 -10600500302 -10586711508 -10615540591 -10790282361 -10793120916 -10643596735 -10586710887 -10588602321 -10611293298 -10586711312 -11495876628 -17927222172 -10587768386 -10603995385 -10586711274 -10712570732 -10822849343 -11259233324 -10586711430 -10767509804 -10779566828 -10841940399 -10586711221 -10586944750 -10586711466 -10733106305 -10695339333 -10828814468 -11296558858 -11133152446 -10816801829 -10600703433 -10586711509 -10586711223 -10586710623 /1e10; coefficient 52239195077 /1e10; endpoint cost 0 /1e10
+psi excess 96689/5000000000000 mu ceil /1e6 106081624 intercept K 1764774142 homogeneous exponent ceil /1e6 211270373
+psi excess 1/500 mu ceil /1e6 109860646 intercept K 63924 homogeneous exponent ceil /1e6 109864469
+psi excess 1/2000 mu ceil /1e6 107001992 intercept K 113893 homogeneous exponent ceil /1e6 107008793
+psi excess 1/5000 mu ceil /1e6 106447861 intercept K 216035 homogeneous exponent ceil /1e6 106460751
+psi excess 1/8000 mu ceil /1e6 106310216 intercept K 318354 homogeneous exponent ceil /1e6 106329204
+psi excess 1/20000 mu ceil /1e6 106172923 intercept K 727807 homogeneous exponent ceil /1e6 106216316
+psi excess 1/40000 mu ceil /1e6 106127237 intercept K 1410307 homogeneous exponent ceil /1e6 106211310
+psi excess 1/60000 mu ceil /1e6 106112016 intercept K 2092820 homogeneous exponent ceil /1e6 106236771
+psi excess 1/80000 mu ceil /1e6 106104408 intercept K 2775337 homogeneous exponent ceil /1e6 106269844
+psi excess 1/100000 mu ceil /1e6 106099843 intercept K 3457854 homogeneous exponent ceil /1e6 106305960
+psi excess 1/125000 mu ceil /1e6 106096192 intercept K 4311002 homogeneous exponent ceil /1e6 106353160
+n 1 degree 81 rank 5 complete lcm clearing; quadrature digits 200
+n 2 degree 82 rank 5 complete lcm clearing; quadrature digits 200
+n 3 degree 83 rank 5 complete lcm clearing; quadrature digits -
+n 4 degree 85 rank 5 complete lcm clearing; quadrature digits -
+n 5 degree 88 rank 5 complete lcm clearing; quadrature digits -
+n 6 degree 89 rank 5 complete lcm clearing; quadrature digits -
+n 7 degree 91 rank 5 complete lcm clearing; quadrature digits -
+n 8 degree 92 rank 5 complete lcm clearing; quadrature digits -

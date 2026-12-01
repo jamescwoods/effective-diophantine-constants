@@ -1,0 +1,4 @@
+profile (3, 3, 7, 7) 11 aux ()
+5 lcm cutoff 55 deleted 1 square-present 1 quad rel digits capped 139 --
+rational row SHA256 5e11f02965c3305854ce4ed55414fdccde5dea2e6e21eb1d57fa626a9b4f83a8
+omitting the +3: false deletion 11 at moment 3, residual sum 7 target 10

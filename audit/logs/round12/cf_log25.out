@@ -1,0 +1,35 @@
+Arb log25: radius 2^-33555752, floor(2^B pi) has 33555458 bits, 117 s
+sha256 of Arb floor(2^33555456 x): aed2cf3ecf44b5a74e174f78e7b6ce9b66fa703dab0404c2cfac0805e44f0f32
+2 <= q <= 2^64 for log25: 42 convergent bands tested, min of 4 q^5 ||q x||^2 = 1.138 at q_n = 3 (must exceed 1)
+slab 2^64..2^96: witness bits(q) = 108, surplus 5j - 2 bits(q) = 104, 0 s
+slab 2^96..2^144: witness bits(q) = 155, surplus 5j - 2 bits(q) = 170, 0 s
+slab 2^144..2^216: witness bits(q) = 228, surplus 5j - 2 bits(q) = 264, 0 s
+slab 2^216..2^324: witness bits(q) = 335, surplus 5j - 2 bits(q) = 410, 0 s
+slab 2^324..2^486: witness bits(q) = 495, surplus 5j - 2 bits(q) = 630, 0 s
+slab 2^486..2^729: witness bits(q) = 740, surplus 5j - 2 bits(q) = 950, 0 s
+slab 2^729..2^1093: witness bits(q) = 1104, surplus 5j - 2 bits(q) = 1437, 0 s
+slab 2^1093..2^1639: witness bits(q) = 1650, surplus 5j - 2 bits(q) = 2165, 0 s
+slab 2^1639..2^2458: witness bits(q) = 2470, surplus 5j - 2 bits(q) = 3255, 0 s
+slab 2^2458..2^3687: witness bits(q) = 3699, surplus 5j - 2 bits(q) = 4892, 0 s
+slab 2^3687..2^5530: witness bits(q) = 5541, surplus 5j - 2 bits(q) = 7353, 0 s
+slab 2^5530..2^8295: witness bits(q) = 8306, surplus 5j - 2 bits(q) = 11038, 0 s
+slab 2^8295..2^12442: witness bits(q) = 12452, surplus 5j - 2 bits(q) = 16571, 0 s
+slab 2^12442..2^18663: witness bits(q) = 18674, surplus 5j - 2 bits(q) = 24862, 0 s
+slab 2^18663..2^27994: witness bits(q) = 28005, surplus 5j - 2 bits(q) = 37305, 0 s
+slab 2^27994..2^41991: witness bits(q) = 42002, surplus 5j - 2 bits(q) = 55966, 0 s
+slab 2^41991..2^62986: witness bits(q) = 62998, surplus 5j - 2 bits(q) = 83959, 0 s
+slab 2^62986..2^94479: witness bits(q) = 94491, surplus 5j - 2 bits(q) = 125948, 0 s
+slab 2^94479..2^141718: witness bits(q) = 141723, surplus 5j - 2 bits(q) = 188949, 0 s
+slab 2^141718..2^212577: witness bits(q) = 212588, surplus 5j - 2 bits(q) = 283414, 0 s
+slab 2^212577..2^318865: witness bits(q) = 318877, surplus 5j - 2 bits(q) = 425131, 0 s
+slab 2^318865..2^478297: witness bits(q) = 478309, surplus 5j - 2 bits(q) = 637707, 1 s
+slab 2^478297..2^717445: witness bits(q) = 717456, surplus 5j - 2 bits(q) = 956573, 1 s
+slab 2^717445..2^1076167: witness bits(q) = 1076176, surplus 5j - 2 bits(q) = 1434873, 1 s
+slab 2^1076167..2^1614250: witness bits(q) = 1614261, surplus 5j - 2 bits(q) = 2152313, 2 s
+slab 2^1614250..2^2421375: witness bits(q) = 2421386, surplus 5j - 2 bits(q) = 3228478, 3 s
+slab 2^2421375..2^3632062: witness bits(q) = 3632073, surplus 5j - 2 bits(q) = 4842729, 5 s
+slab 2^3632062..2^5448093: witness bits(q) = 5448099, surplus 5j - 2 bits(q) = 7264112, 8 s
+slab 2^5448093..2^8172139: witness bits(q) = 8172151, surplus 5j - 2 bits(q) = 10896163, 14 s
+slab 2^8172139..2^12258208: witness bits(q) = 12258217, surplus 5j - 2 bits(q) = 16344261, 23 s
+slab 2^12258208..2^16777216: witness bits(q) = 16777228, surplus 5j - 2 bits(q) = 27736584, 39 s | top matrix valid on both endpoints: True; partial quotients found 9802185, largest (after removing 0 undone trial quotients) 115501548, raw max seen 115501548, last denominator bits 16777228
+certified slabs 31, minimum doubled size surplus 104, contiguous 2^64 -> 2^16777216, total 213 s

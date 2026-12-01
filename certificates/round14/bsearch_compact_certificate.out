@@ -1,0 +1,8 @@
+Sturm counted 12 interior extrema; upper natural logs of physical maxima per Bn -13625208404 -13586494785 -13573311910 -13584180338 -13575527131 -13599773163 -13599573638 -13579945287 -13591420152 -13578723705 -13580583046 -13572804498 /1e10; coefficient 41958349300 /1e10; endpoint cost 0 /1e10
+profile denominator 2981 endpoint costs nats ceiling (1e10) 0
+support mass raw 1/4444671 rigorous log(Phi)/N > 2249563326 /1e16 for N>=2^100
+same-profile rate; raw / deleted (ceil 1e11) 1454273610234 1454272631609 saving exceeds 978624 /1e11; K= 9502315232851804511006660407722 <2^ 103
+literal n=1500 deletes p=2999: residual numerator degree 2670; pole residue 2990
+N 1 independent quadrature digits 138
+N 2 independent quadrature digits 138
+128 exact rational entries; SHA256 fbeaf6c9cb49d8b603c044e7ab671a27cf18771d57f235ae6ec062173626b522

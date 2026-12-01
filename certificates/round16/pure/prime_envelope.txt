@@ -1,0 +1,9 @@
+cutoff 536870912 primes 28192750 higher powers 2836 fixed sum 144114150286727955
+den 4000 offset 394 first attainer 3445943
+den 5000 offset 566 first attainer 3445943
+den 8000 offset 824 first attainer 3445943
+den 10000 offset 1081 first attainer 12871811
+den 12500 offset 1513 first attainer 30909673
+den 16000 offset 2054 first attainer 30909673
+den 20000 offset 2812 first attainer 110102617
+den 24000 offset 3729 first attainer 110102617

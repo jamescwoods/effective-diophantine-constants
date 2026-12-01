@@ -1,0 +1,1 @@
+64 continuum positive buffer in ten-millionths 4000000 pass 1 visited boxes 68023 max depths 39

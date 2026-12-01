@@ -1,0 +1,7 @@
+Euler-product zero-free rectangle and three smoothed-Perron errors checked; psi,theta tail for ln(x)>=2^435.
+N0=2^216, Q= 20000000 groups 5264 horizon 8888888 maximum retained pieces per period 14
+physical extrema boxes (floor,ceil t*1e9) [(10149456338, 10149456339), (38798878746, 38798878747), (3538550995749, 3538550995750)]
+prime mass lower (ideal, times 1e15): 56623466468125 theta error upper in 1e12 893
+rates upper 1e12 U,V,c -3880799858462 6710101784877 1784808250772
+Cor15.1 global alone, K<2^220; full-log exponent upper (1e12) 4052932674136 sum reciprocal endpoints < (in millionths) 19123953
+exponent upper 1e12 4052931321135 K finite-range bit_length 220 global bound K<2^(2^438) headline 4.0529314 margin in 1e12 78865

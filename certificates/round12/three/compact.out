@@ -1,0 +1,24 @@
+base rates log2 (clear, a1) and a1 rounding bits: 467586815 6545230267 1174
+degree, maxima, offset, upper/lower/coeff rounding bits 37 36 148 707 77 1174
+maxima centers and certified upper log2 in billionths [(80814105862, -3984980957), (92798245324, -3967551902), (93587524292, -3967536917), (94413066455, -3967536917), (96464996536, -3969570797), (100322372604, -3967536917), (100864066792, -3967696146), (101382058274, -3967724131), (102208215413, -3967581799), (106212698898, -3968643739), (106810844329, -3968252775), (107656655211, -3967536917), (108123945343, -3967536917), (108693120571, -3967536917), (109264662018, -3967536917), (109856706841, -3967822889), (113133722124, -3968544540), (113894879085, -3967970818), (115119184804, -3967536917), (118218912546, -3967784833), (120840413670, -3969140354), (144889543769, -4024388887), (159452071989, -4089721164), (175602002281, -4194313408), (336712784037, -4122445739), (375474342615, -3981562479), (383432865289, -3970285355), (387844371871, -3967547938), (389203913493, -3967536917), (390282929358, -3967541524), (391349305897, -3968214429), (391831062352, -3968014659), (392824934115, -3967536917), (393536698339, -3967858948), (394319404557, -3967536917), (396723985305, -3968355086)]
+two lower lower-profile billionths [(94413066455, -3967536918, 77), (392824934115, -3967536918, 77)]
+orientation, n, exact normalized triple and denominator SHA-256; quad rel.err. < 1e-100 False 1 c596533d31f8ac4ecfee7a5cb2d6140c7c0dbfbee32dafb3842f3681bd9359ec
+orientation, n, exact normalized triple and denominator SHA-256; quad rel.err. < 1e-100 False 3 269b8f92e9d2251b92ac620c3244c68597590f6d032409ff1ea98e919896a08f
+orientation, n, exact normalized triple and denominator SHA-256; quad rel.err. < 1e-100 False 5 a1467ebd845bd3eb45170f45956489460f28969e25f637b51e0d2f4e1c75f522
+orientation, n, exact normalized triple and denominator SHA-256; quad rel.err. < 1e-100 True 1 18dda9c8be5f87fead9f7c8367d90250dd2280b6f65ff0a1a5f597d5edd0ce4d
+orientation, n, exact normalized triple and denominator SHA-256; quad rel.err. < 1e-100 True 3 3c32716904708af70c4ff1326f336f074ded7e258d413da0d081b4d01bdc58ba
+orientation, n, exact normalized triple and denominator SHA-256; quad rel.err. < 1e-100 True 5 3240436a5733e034ba04bee148547e6cccb35d3a4ce5040d85624d2a71e3e7c1
+inhomogeneous (psi slope excess reciprocal, loss, exponent billionths) 8000 12122 4110542197
+inhomogeneous (psi slope excess reciprocal, loss, exponent billionths) 20000 81034 4110273397
+inhomogeneous (psi slope excess reciprocal, loss, exponent billionths) 100000 381644 4110130048
+inhomogeneous (psi slope excess reciprocal, loss, exponent billionths) 1000000 3828856 4110097796
+inhomogeneous (psi slope excess reciprocal, loss, exponent billionths) 3000000 11945382 4110095406
+inhomogeneous (psi slope excess reciprocal, loss, exponent billionths) 10000000 46482618 4110094570
+natural ln3 tail loss, mu, optimal-prefactor exponent billionths 12122 4110542197 4111264724
+homogeneous tail: loss, exponent billionths, exponent with optimal prefactor, billionths 2861 4110629128 4110714393
+margin bits at exponent 4.112 43137
+margin bits at exponent 4.111 9583
+margin bits at exponent 4.11 -23972
+margin bits at exponent 4.109 -57526
+margin bits at exponent 4.108 -91080
+margin bits at exponent 4.107 -124635

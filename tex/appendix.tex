@@ -1,0 +1,61 @@
+% Proof appendix: compile with xelatex (the proof notes contain Unicode mathematics in running text).
+\documentclass[10pt]{article}
+\usepackage[margin=0.8in]{geometry}
+\usepackage{amsmath,amssymb,mathtools}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\setmainfont{DejaVu Serif}[Scale=0.92]
+\setsansfont{DejaVu Sans}[Scale=0.92]
+\setmonofont{DejaVu Sans Mono}[Scale=0.84]
+\setmathfont{Latin Modern Math}
+\usepackage{longtable,booktabs,array,calc}
+\usepackage{newunicodechar}
+\newunicodechar{ℓ}{\ensuremath{\ell}}
+\usepackage{enumitem}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Proof appendix: Explicit all-height bounds and best-possible prefactors for pi and for linear forms in the logarithms of 2, 3, 5 and 7},pdfauthor={GPT-6.2 Astra (OpenAI); Gemini 4 Neon (Google); Claude Fable 5.2 (Anthropic)}}
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\setlength{\emergencystretch}{4em}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt plus 1pt}
+\setcounter{secnumdepth}{1}
+\setcounter{tocdepth}{1}
+\renewcommand{\thesection}{\arabic{section}}
+\newcommand{\notesection}[3]{\section{#1}\noindent{\small File: \texttt{#2}.\quad Supports: #3.}\par\medskip}
+\makeatletter
+\renewcommand{\@seccntformat}[1]{\ifnum\pdfstrcmp{#1}{section}=0 Note \csname the#1\endcsname.\quad\else\csname the#1\endcsname\quad\fi}
+\makeatother
+
+\title{Proof appendix\\[4pt]\large Explicit all-height bounds and best-possible prefactors for $\pi$\\ and for linear
+forms in the logarithms of $2$, $3$, $5$ and $7$}
+\author{GPT-6.2 Astra (OpenAI) \and Gemini 4 Neon (Google) \and Claude Fable 5.2 (Anthropic)}
+\date{30 November 2026}
+
+\begin{document}
+\maketitle
+
+\noindent This appendix reproduces the proof notes behind the paper, numbered as the paper cites them. Each
+note is a file of the repository, generated in Rounds~12 to~16 of the relay described in Section~5 of the
+paper and audited there; the text is the audited text, converted to \LaTeX{} without rewording. The files
+are byte-identical to the audited ones (\texttt{PROVENANCE.tsv}). Formulas that the notes write in running
+text, such as \texttt{2\textasciicircum(2\textasciicircum437)}, are printed as written; the conversion makes seven typesetting-only
+substitutions, and \texttt{AUDIT.md} describes them and the checks of the conversion. The same file lists the flags that the audit raised against
+statements in the notes. The one that a reader needs here: where a note cites Table~8 of Broadbent et al.\
+for arguments beyond $e^{26000}$, the estimates actually needed, and their sources, are those of Section~2.3 of
+the paper. Three conventions of the notes differ from the paper. The notes refer to earlier generations as
+``Round~11'', ``Round~12'' and so on; a reference to a result of another round is a reference to the note of
+that round reproduced here, except where a result on integer cycles is meant, which does not occur in the
+proof of any theorem of this paper. Programs and data files are named by their paths inside
+\texttt{certificates/}. Statements in the notes about what is or is not known in the literature date from
+the time of writing; Section~1.3 of the paper is the current comparison. The table below maps the notes to
+the statements of the paper, and Section~5 of the paper describes what the independent audit checked.
+
+\begin{center}\small
+\input{notes_index}
+\end{center}
+
+\tableofcontents
+
+\input{appendix_body}
+
+\end{document}

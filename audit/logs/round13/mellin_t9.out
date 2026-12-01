@@ -1,0 +1,2 @@
+a=(1, 3) b=(0, 0) n=2^9 (the threshold): v_2(2^(D+1) A_n) = 2, v = 2, denominator exactly 2^(dn+1-v): True  [0 s]
+a=(1, 2) b=(0, 1) n=2^9 (the threshold): v_2(2^(D+1) A_n) = 2, v = 2, denominator exactly 2^(dn+1-v): True  [1 s]

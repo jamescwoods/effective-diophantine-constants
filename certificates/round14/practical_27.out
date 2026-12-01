@@ -1,0 +1,10 @@
+S70 13 14 14 27 aux []
+n 1 cut 31 eligible primes 7 deleted [] rank 3
+n 2 cut 59 eligible primes 13 deleted [] rank 3
+n 3 cut 87 eligible primes 19 deleted [41] rank 3
+n 4 cut 115 eligible primes 26 deleted [11] rank 3
+n 5 cut 143 eligible primes 30 deleted [17, 23] rank 3
+n 6 cut 171 eligible primes 35 deleted [41, 83] rank 3
+n 7 cut 199 eligible primes 42 deleted [19, 97] rank 3
+n 8 cut 227 eligible primes 45 deleted [37, 109] rank 3
+audited prime-square cases [] exact row hash 9e45e10c5b9296301884470cf276d610145e4bb2610db3582620eeef55de6239 quadratures 12 worst log10 relative error <= -145

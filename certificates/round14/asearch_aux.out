@@ -1,0 +1,7 @@
+aligned positive profiles screened 4644 candidate factors [(7, -71), (15, -151), (87, -883), (3, -35), (5, -49), (113, -1225), (121, -1225), (29, -245), (7, -334, 2695)]
+numerical 4.0723162002 B 270 indices [0, 1, 2, 8] weights [130, np.int64(139), np.int64(139), 1]
+numerical 4.0723464893 B 270 indices [0, 1, 2, 8] weights [129, np.int64(140), np.int64(140), 1]
+numerical 4.0739840827 B 270 indices [0, 1, 2, 9] weights [129, np.int64(140), np.int64(140), 1]
+numerical 4.0753890408 B 270 indices [0, 1, 2, 8] weights [131, np.int64(138), np.int64(138), 1]
+numerical 4.0757296734 B 270 indices [0, 1, 2, 9] weights [130, np.int64(139), np.int64(139), 1]
+Unperturbed at same 3000 cutoff 4.0530769317

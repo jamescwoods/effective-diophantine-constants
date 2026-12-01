@@ -1,0 +1,23 @@
+check_temp tail N>=2^42: nat clearance slope ceil/1e8 98053542 intervals 680
+certified points 650901 upper-envelope advances 371352 ln tail slope in billionths 4053352879 tail K 363
+slope table (linear exponent and additive bit cost)
+4.05445 8725
+4.05440 8846
+4.05435 9476
+4.05430 10188
+4.05425 10900
+4.05420 11612
+4.05415 12324
+4.05412 12751
+4.05405 13747
+4.05400 14459
+4.05395 15171
+4.05390 18239
+4.05385 21368
+4.05380 25012
+4.05375 36127
+4.05370 158545
+4.05365 30689247
+4.05360 162092197
+optimal prefactor natural nu upper/1e9 4054540717 finite worst at log2 denominator 17756239
+optimal prefactor ratio nu upper/1e9 4054323765 finite worst at log2 denominator 35457263

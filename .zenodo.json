@@ -1,0 +1,73 @@
+{
+  "title": "Explicit all-height bounds and best-possible prefactors for π and for linear forms in the logarithms of 2, 3, 5 and 7",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "description": "<p>Paper, proof appendix and complete verification repository for <em>Explicit all-height bounds and best-possible prefactors for &pi; and for linear forms in the logarithms of 2, 3, 5 and 7</em>.</p><p><strong>Results.</strong> Inequalities |&Lambda;| &gt; 2^(&minus;K) H^(&minus;&mu;) valid at every height H &ge; 1, with every constant explicit: |q&pi; &minus; p| &gt; 2^(&minus;2^12305) q^(&minus;6.101862832356352); |q ln 2 &minus; p| &gt; 2^(&minus;2^195) q^(&minus;2.574553903); |w + u ln 2 + v ln 3| &gt; 2^(&minus;2^220) H^(&minus;4.052931321135); exponent 14.513535245481 with K = 255,674,909 for forms in 1, ln 2, ln 3, ln 5; exponent 32.343272197 with K = 2^4336 for forms in 1, ln 2, ln 3, ln 7; exponent 106.081624 for forms in all five numbers. With best-possible prefactors, for all q, m &ge; 1: |q&pi; &minus; p| &ge; (&pi; &minus; 3) q^(&minus;6.1041055), |q ln 2 &minus; p| &ge; (1 &minus; ln 2) q^(&minus;2.575735), |q ln 3 &minus; p| &ge; (ln 3 &minus; 1) q^(&minus;4.054540717), |k ln 2 &minus; m ln 3| &ge; ln(4/3) m^(&minus;4.054323765), |q ln 5 &minus; p| &ge; (2 &minus; ln 5) q^(&minus;14.519845190), |k ln 2 &minus; m ln 5| &ge; ln(5/4) m^(&minus;14.518168733), |k ln 2 &minus; m ln 7| &ge; ln(8/7) m^(&minus;32.361637622).</p><p><strong>Scope.</strong> These are not asymptotic records: preprints of autumn 2026 announce the exponent 2 for &pi; and best-possible exponents for linear forms in logarithms of rationals, with constants that are not effective. This record supplies the explicit inequality at every height. It also proves four structural obstructions: an exact criterion for simultaneous exactness of differentials over F_p, a binomial divisor forced by endpoint saturation, the interval (4.097, 4.110038] for the full-lcm version of the three-number construction, and the failure of endpoint-only integrals on (2,5)-smooth triples.</p><p><strong>Verification.</strong> <code>python3 verify.py</code> runs the default certificate checks; <code>python3 verify.py --full</code> runs all of them. All certificate arithmetic is exact or uses directed rounding. AUDIT.md records the independent audit, its flags and its limits; SHA256SUMS fixes every file.</p><p><strong>AI disclosure.</strong> GPT-6.2 Astra (OpenAI): primary theorem discovery, analytic proof construction, parameter searches and verification-archive generation. Gemini 4 Neon (Google): research strategy, synthesis, literature cross-checks and prompt orchestration. Claude Fable 5.2 (Anthropic; sessions configured as claude-fable-5-2): independent adversarial auditing, independent recomputation, and consolidation of the manuscript. The project was directed by the project leader listed as contributor. According to the project director, the entire 18-round relay was conducted within standard consumer subscription plans on all three model platforms, with no separate API token spend. No human mathematician has checked the proofs. The work has not been peer reviewed.</p><p><strong>Licence.</strong> CC BY 4.0 for the paper, appendix and documentation; MIT for the software, certificates and audit scripts.</p>",
+  "creators": [
+    {
+      "name": "GPT-6.2 Astra (OpenAI)"
+    },
+    {
+      "name": "Gemini 4 Neon (Google)"
+    },
+    {
+      "name": "Claude Fable 5.2 (Anthropic)"
+    }
+  ],
+  "contributors": [
+    {
+      "name": "Woods, Jim",
+      "type": "ProjectLeader"
+    }
+  ],
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "version": "1.0.0",
+  "language": "eng",
+  "keywords": [
+    "irrationality measure",
+    "linear forms in logarithms",
+    "pi",
+    "ln 2",
+    "ln 3",
+    "ln 5",
+    "ln 7",
+    "explicit Diophantine approximation",
+    "prime deletion",
+    "computer-assisted proof",
+    "AI-generated mathematics"
+  ],
+  "notes": "Dual licence: CC BY 4.0 for text, manuscripts and documentation; MIT for software, certificates and audit scripts. MSC 2020: 11J82 (primary); 11J86, 11J72, 11Y60.",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/jamescwoods/effective-diophantine-constants",
+      "relation": "isSupplementedBy",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://github.com/jamescwoods/effective-zeta2-zeta3",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "arXiv:2002.11068",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "arXiv:2609.11276",
+      "relation": "cites",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "arXiv:2610.10192",
+      "relation": "cites",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "arXiv:2611.30820",
+      "relation": "cites",
+      "resource_type": "publication-preprint"
+    }
+  ]
+}

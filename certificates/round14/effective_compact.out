@@ -1,0 +1,19 @@
+Sturm counted 11 interior extrema; upper natural logs of physical maxima per Bn -13615955187 -13587237279 -13573606059 -13575631437 -13572670354 -13597082914 -13582407587 -13595452983 -13573037010 -13574546744 -13574515641 /1e10; coefficient 41957215061 /1e10; endpoint cost 0 /1e10
+positive chamber mass > 5209221990703 /1e20; global effective exponent ceil(1e12 mu) = 14542962212339 loss < 2^ 99 exact loss 593881756732934655704941512858
+raw no-deletion exponent ceil(1e12 mu) = 14542964478620 loss K 256153498
+moderate all-height (new global psi 1+1/8000 with +824) 14548403688 /1e9, K 20399
+standalone all-height 14543398702 /1e9, K 497269
+optimal prefactor 23 sieve denominator 7500 K -1263 raw slope 14548766493 /1e9, endpoint exponent 14548766493 /1e9
+optimal prefactor 24 sieve denominator 10500 K 2439 raw slope 14547108092 /1e9, endpoint exponent 14547253468 /1e9
+n 1 independent 96-point composite Gauss–Legendre, relative digits capped 139 138
+n 1 cutoff 22 rank 4 all deleted []
+n 2 independent 96-point composite Gauss–Legendre, relative digits capped 139 138
+n 2 cutoff 22 rank 4 all deleted []
+n 3 cutoff 24 rank 4 all deleted []
+n 4 cutoff 24 rank 4 all deleted []
+n 5 cutoff 24 rank 4 all deleted []
+n 6 cutoff 26 rank 4 all deleted []
+n 7 cutoff 26 rank 4 all deleted []
+n 8 cutoff 27 rank 4 all deleted []
+128 rational entries SHA256 9267c998f62040135da4c43b7629b1f827e195e4a8f54282f25dc37ab8711b65
+positive deletion witness n,p,residual degree, threshold, cutoff>=p^2: 3125627 1009 456 754

@@ -1,0 +1,6 @@
+block 1 exact: D = 7434, floor(H/2) = 4645; bits of numerator/denominator: a_j [(35708, 8941), (35696, 8923), (35735, 8956)] ; b_j [(26766, 1), (26772, 1), (26778, 1)]  [29 s]
+   K = 25*2^(4-floor(H/2))*lcm(1..D) clears all six numbers of block 1
+   block 1: 919 eligible primes; removable by the true denominators: 150; support test: 150; my modular computation: 150; all three lists identical: True  [52 s]
+   block 1: prime tests 919, joint deletions 150 (claimed (919, 150)), removable but missed by the support test 0, support test wrong 0  [82 s]
+   block 2: prime tests 1710, joint deletions 290 (claimed (1710, 290)), removable but missed by the support test 0, support test wrong 0  [234 s]
+   block 3: prime tests 2463, joint deletions 409 (claimed (2463, 409)), removable but missed by the support test 0, support test wrong 0  [553 s]

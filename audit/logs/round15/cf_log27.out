@@ -1,0 +1,29 @@
+Arb log27: radius 2^-525609, floor(2^B pi) has 525314 bits, 1 s
+sha256 of Arb floor(2^525312 x): 538afe2a4596bd326354e03b6c0e01232f1b0c7282fce17ff97477bf88c72478
+2 <= q <= 2^64 for log27: 30 convergent bands tested, min of 4 q^5 ||q x||^2 = 4.750 at q_n = 1 (must exceed 1)
+slab 2^64..2^96: witness bits(q) = 107, surplus 5j - 2 bits(q) = 106, 0 s
+slab 2^96..2^144: witness bits(q) = 155, surplus 5j - 2 bits(q) = 170, 0 s
+slab 2^144..2^216: witness bits(q) = 227, surplus 5j - 2 bits(q) = 266, 0 s
+slab 2^216..2^324: witness bits(q) = 335, surplus 5j - 2 bits(q) = 410, 0 s
+slab 2^324..2^486: witness bits(q) = 498, surplus 5j - 2 bits(q) = 624, 0 s
+slab 2^486..2^729: witness bits(q) = 741, surplus 5j - 2 bits(q) = 948, 0 s
+slab 2^729..2^1093: witness bits(q) = 1105, surplus 5j - 2 bits(q) = 1435, 0 s
+slab 2^1093..2^1639: witness bits(q) = 1651, surplus 5j - 2 bits(q) = 2163, 0 s
+slab 2^1639..2^2458: witness bits(q) = 2467, surplus 5j - 2 bits(q) = 3261, 0 s
+slab 2^2458..2^3687: witness bits(q) = 3698, surplus 5j - 2 bits(q) = 4894, 0 s
+slab 2^3687..2^5530: witness bits(q) = 5539, surplus 5j - 2 bits(q) = 7357, 0 s
+slab 2^5530..2^8295: witness bits(q) = 8307, surplus 5j - 2 bits(q) = 11036, 0 s
+slab 2^8295..2^12442: witness bits(q) = 12452, surplus 5j - 2 bits(q) = 16571, 0 s
+slab 2^12442..2^18663: witness bits(q) = 18675, surplus 5j - 2 bits(q) = 24860, 0 s
+slab 2^18663..2^27994: witness bits(q) = 28005, surplus 5j - 2 bits(q) = 37305, 0 s
+slab 2^27994..2^41991: witness bits(q) = 42003, surplus 5j - 2 bits(q) = 55964, 0 s
+slab 2^41991..2^62986: witness bits(q) = 62998, surplus 5j - 2 bits(q) = 83959, 0 s
+slab 2^62986..2^94479: witness bits(q) = 94491, surplus 5j - 2 bits(q) = 125948, 0 s
+slab 2^94479..2^141718: witness bits(q) = 141730, surplus 5j - 2 bits(q) = 188935, 0 s
+slab 2^141718..2^212577: witness bits(q) = 212589, surplus 5j - 2 bits(q) = 283412, 0 s
+slab 2^212577..2^262144: witness bits(q) = 262152, surplus 5j - 2 bits(q) = 538581, 0 s | top matrix valid on both endpoints: True; partial quotients found 153057, largest (after removing 0 undone trial quotients) <= 2^20, raw max seen 1045247, last denominator bits 262152
+certified slabs 21, minimum doubled size surplus 106, contiguous 2^64 -> 2^262144, total 1 s
+
+real	0m1.450s
+user	0m0.528s
+sys	0m0.020s

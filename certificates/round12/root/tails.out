@@ -1,0 +1,3 @@
+All n>=2^47: deleted log/n > 499427766 /1e8; G/E upper in billionths 2574909784
+All ln(q)>=2e15: exponent 2.5751; prefactor 1-ln(2).
+All six full factorial ratios and three derivative rows pass at n=1,...,10.

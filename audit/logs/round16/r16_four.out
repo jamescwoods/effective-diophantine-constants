@@ -1,0 +1,21 @@
+four_win.json: ends [54, 56, 63, 72]; 18 factors; exponent matrix det -1, sum |inverse| = 38; product square-free True, degree 43, real roots in [54,72]: 43 (all real and inside: True); weighted degree 1.786610803 (in (1,2))
+   p = 2: r = 3, sum w_i v_i - r = 2.700e-08 (must be >= 0)
+   p = 3: r = 3, sum w_i v_i - r = 2.300e-08 (must be >= 0)
+   p = 7: r = 1, sum w_i v_i - r = 7.000e-09 (must be >= 0)
+   n=1: degree 82; integral (j=1, second interval) = 2.4522735e+62; quadrature/exact - 1 = -8.99e-599
+   n=2: degree 84; integral (j=1, second interval) = 3.7823491e+61; quadrature/exact - 1 = -5.17e-596
+   exact rows n = 1..8: rank 4 in 8 of 8; L_n = lcm(1..max(n, D+3-n)) clears every entry in 8 of 8  [52 s]
+   42 interior maxima (one per root gap; claimed 42); U = -1.00267240358; grid maximum -1.002672412; G(R = 80.0837255) = 4.50951488109
+   delta = 1.93378e-8: -U - c = 0.0026723842; mu = 2061.64773121; K = 33993737123.19; nu = mu + (ceil K + 2 mu)/2^24 = 4087.83260284   [claimed: mu 2061.647732, K 33993737124]
+five4_win.json: ends [56, 60, 63, 70, 72]; 19 factors; exponent matrix det 1, sum |inverse| = 77; product square-free True, degree 43, real roots in [56,72]: 43 (all real and inside: True); weighted degree 1.929178417 (in (1,2))
+   p = 2: r = 3, sum w_i v_i - r = 1.700e-08 (must be >= 0)
+   p = 3: r = 2, sum w_i v_i - r = 2.200e-08 (must be >= 0)
+   p = 5: r = 1, sum w_i v_i - r = 9.000e-09 (must be >= 0)
+   p = 7: r = 1, sum w_i v_i - r = 9.000e-09 (must be >= 0)
+   n=1: degree 81; integral (j=1, second interval) = -1.3380739e+67; quadrature/exact - 1 = 1.24e-601
+   n=2: degree 82; integral (j=1, second interval) = -3.6729419e+65; quadrature/exact - 1 = -3.07e-599
+   exact rows n = 1..8: rank 5 in 8 of 8; L_n = lcm(1..max(n, D+4-n)) clears every entry in 8 of 8  [138 s]
+   42 interior maxima (one per root gap; claimed 42); U = -1.05867106239; grid maximum -1.058671063; G(R = 68.0972784) = 5.22391950762
+   delta = 1.93378e-8: -U - c = 0.058671043; mu = 106.081623965; K = 1764774141.889; nu = mu + (ceil K + 2 mu)/2^24 = 211.270372454   [claimed: mu 106.081624, K 1764774142]
+   delta = 0.0002: -U - c = 0.058471062; mu = 106.447860753; K = 216034.4473448; nu = mu + (ceil K + 2 mu)/2^24 = 106.460750132   [claimed: mu 106.447861, K 216035]
+   delta = 2.5e-5: -U - c = 0.058646062; mu = 106.127236062; K = 1410306.77947; nu = mu + (ceil K + 2 mu)/2^24 = 106.211309561   [claimed: mu 106.127237, K 1410307, nu 106.211310]

@@ -1,0 +1,3 @@
+Fixed-base losses per degree: Bai 223/743 ZZ 0
+Bai joint perturbations, vertices/rays/minimum/optimal slopes: (7, 12, (Fraction(928, 3095), Fraction(-1, 5), Fraction(-2, 5)))
+Bai critical cubic has no root mod 13; loss 928/3095 > 1/6.

@@ -1,0 +1,54 @@
+rounded 15-factor
+n 1 powers 1 1 1 1 2 2 2 2 2 2 2 2 2 2 2 | cutoff,removed,square-present,quad-digits 46 0 0 138
+n 2 powers 1 2 1 1 2 2 2 2 2 2 2 2 2 2 2 | cutoff,removed,square-present,quad-digits 46 0 0 138
+n 3 powers 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 | cutoff,removed,square-present,quad-digits 48 0 0 --
+n 4 powers 2 3 2 2 2 2 2 2 2 2 2 2 2 2 2 | cutoff,removed,square-present,quad-digits 48 0 0 --
+n 5 powers 3 3 2 2 2 2 2 2 2 2 2 2 2 2 2 | cutoff,removed,square-present,quad-digits 48 0 0 --
+n 6 powers 3 4 3 3 2 2 2 2 2 2 2 2 2 2 2 | cutoff,removed,square-present,quad-digits 50 0 0 --
+n 7 powers 4 5 3 3 2 2 2 2 2 2 2 2 2 2 2 | cutoff,removed,square-present,quad-digits 51 0 0 --
+n 8 powers 4 5 4 3 2 2 2 2 2 2 2 2 2 2 2 | cutoff,removed,square-present,quad-digits 51 0 0 --
+rational row SHA256 39200d30c1cefbe1338cf748cda8d25380c28cf4ed460814002c706e00d21e33
+nonvacuous chamber n, p, residual degree, residue target, lcm valuation: 100899999999840 1009 189 849 4
+rounded cubic profile
+n 1 powers 1 1 1 1 2 2 2 2 2 2 2 2 2 2 | cutoff,removed,square-present,quad-digits 46 0 0 137
+n 2 powers 1 2 1 1 2 2 2 2 2 2 2 2 2 2 | cutoff,removed,square-present,quad-digits 46 0 0 138
+n 3 powers 2 2 2 2 2 2 2 2 2 2 2 2 2 2 | cutoff,removed,square-present,quad-digits 48 0 0 --
+n 4 powers 2 3 2 2 2 2 2 2 2 2 2 2 2 2 | cutoff,removed,square-present,quad-digits 48 0 0 --
+n 5 powers 3 3 2 2 2 2 2 2 2 2 2 2 2 2 | cutoff,removed,square-present,quad-digits 48 0 0 --
+n 6 powers 3 4 3 3 2 2 2 2 2 2 2 2 2 2 | cutoff,removed,square-present,quad-digits 50 0 0 --
+n 7 powers 4 5 3 3 2 2 2 2 2 2 2 2 2 2 | cutoff,removed,square-present,quad-digits 51 0 0 --
+n 8 powers 4 5 4 3 2 2 2 2 2 2 2 2 2 2 | cutoff,removed,square-present,quad-digits 51 0 0 --
+rational row SHA256 0d8bcd331981150d0866fc4852b2deca840df8e48ad67caf1b7c035955598be4
+nonvacuous chamber n, p, residual degree, residue target, lcm valuation: 100899999999840 1009 195 849 4
+rounded final cubic profile
+n 1 powers 1 1 1 1 2 2 2 2 2 2 2 2 2 2 2 2 | cutoff,removed,square-present,quad-digits 58 0 0 137
+n 2 powers 1 2 1 1 2 2 2 2 2 2 2 2 2 2 2 2 | cutoff,removed,square-present,quad-digits 58 0 0 137
+n 3 powers 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 | cutoff,removed,square-present,quad-digits 60 0 0 --
+n 4 powers 2 3 2 2 2 2 2 2 2 2 2 2 2 2 2 2 | cutoff,removed,square-present,quad-digits 60 0 0 --
+n 5 powers 3 3 2 2 2 2 2 2 2 2 2 2 2 2 2 2 | cutoff,removed,square-present,quad-digits 60 0 0 --
+n 6 powers 3 4 3 3 2 2 2 2 2 2 2 2 2 2 2 2 | cutoff,removed,square-present,quad-digits 62 0 0 --
+n 7 powers 4 5 3 3 2 2 2 2 2 2 2 2 2 2 2 2 | cutoff,removed,square-present,quad-digits 63 0 0 --
+n 8 powers 4 5 4 3 2 2 2 2 2 2 2 2 2 2 2 2 | cutoff,removed,square-present,quad-digits 63 0 0 --
+rational row SHA256 ce2c0497f23975e93bfe51ba8447a0e80f2958ba567601c68e48ca565e0b7e95
+nonvacuous chamber n, p, residual degree, residue target, lcm valuation: 100899999999840 1009 207 849 4
+rounded final quartic winner
+n 1 powers 1 1 1 1 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 | cutoff,removed,square-present,quad-digits 104 0 0 136
+n 2 powers 1 2 1 1 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 | cutoff,removed,square-present,quad-digits 104 0 0 136
+n 3 powers 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 | cutoff,removed,square-present,quad-digits 106 0 0 --
+n 4 powers 2 3 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 | cutoff,removed,square-present,quad-digits 106 0 0 --
+n 5 powers 3 3 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 | cutoff,removed,square-present,quad-digits 106 0 0 --
+n 6 powers 3 4 3 3 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 | cutoff,removed,square-present,quad-digits 108 0 0 --
+n 7 powers 3 5 3 3 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 | cutoff,removed,square-present,quad-digits 108 0 0 --
+n 8 powers 4 5 4 3 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 | cutoff,removed,square-present,quad-digits 109 0 0 --
+rational row SHA256 a720b05eff32a3784f97ff02ca6794919fe89a0d3fff5de3fdb03b44086f4b08
+nonvacuous chamber n, p, residual degree, residue target, lcm valuation: 100899999999840 1009 231 849 4
+rounded 14-factor
+n 1 powers 1 1 1 1 2 2 2 2 2 2 2 2 2 2 | cutoff,removed,square-present,quad-digits 42 0 0 138
+n 2 powers 1 2 1 1 2 2 2 2 2 2 2 2 2 2 | cutoff,removed,square-present,quad-digits 42 0 0 138
+n 3 powers 2 2 2 2 2 2 2 2 2 2 2 2 2 2 | cutoff,removed,square-present,quad-digits 44 0 0 --
+n 4 powers 2 3 2 2 2 2 2 2 2 2 2 2 2 2 | cutoff,removed,square-present,quad-digits 44 0 0 --
+n 5 powers 3 3 2 2 2 2 2 2 2 2 2 2 2 2 | cutoff,removed,square-present,quad-digits 44 0 0 --
+n 6 powers 3 4 3 3 2 2 2 2 2 2 2 2 2 2 | cutoff,removed,square-present,quad-digits 46 0 0 --
+n 7 powers 4 5 3 3 2 2 2 2 2 2 2 2 2 2 | cutoff,removed,square-present,quad-digits 47 0 0 --
+n 8 powers 4 5 4 3 2 2 2 2 2 2 2 2 2 2 | cutoff,removed,square-present,quad-digits 47 0 0 --
+rational row SHA256 91b81396e8b1fa4b09cf501573dc23982a8cc5ec1f75391af7ef49fc9cc84bd8

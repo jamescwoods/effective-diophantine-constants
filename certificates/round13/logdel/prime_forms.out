@@ -1,0 +1,10 @@
+B 23 prime chambers 11 trimmed 125373 mass lower (1e9) 63085973 physical/coeff/clear upper (1e9 log2) -3861990342 6747960156 1762233214 full form exponent (1e9) 4052941766 loss bitlength 74 loss 10047062981090123780189
+B 23 exact moment rows 24 quadratures 12 worst error exponent -162 shared finite field checks 3100 hash 79b309d29657df81dcd36e52eb8bf2e90c5046dda694184e57829c417ef0a446
+B 25 prime chambers 12 trimmed 125829 mass lower (1e9) 59498257 physical/coeff/clear upper (1e9 log2) -3872157076 6727518098 1774565038 full form exponent (1e9) 4053258678 loss bitlength 74 loss 10037488107670936911365
+B 25 exact moment rows 24 quadratures 12 worst error exponent -158 shared finite field checks 3189 hash 922d668178ec158b0b19609b819928f5fe87f3b85e35cc147e1bf8faaf437e6d
+B 27 prime chambers 13 trimmed 126217 mass lower (1e9) 56621848 physical/coeff/clear upper (1e9 log2) -3880800484 6710100019 1784810537 full form exponent (1e9) 4052934778 loss bitlength 74 loss 10029020218947520508672
+B 27 exact moment rows 24 quadratures 12 worst error exponent -154 shared finite field checks 3293 hash 0c43c0501f0d16a8a62161044fd40f7c39d1c11935f318abee29bee2d15ea999
+all-x psi envelopes, B=23, blocks 1 positive chambers 11 slope 1e9 4080521671 loss 119257
+all-x psi envelopes, B=23, blocks 4 positive chambers 40 slope 1e9 4071942595 loss 336426
+all-x psi envelopes, B=23, blocks 10 positive chambers 101 slope 1e9 4061356706 loss 2088277
+all-x psi envelopes, B=23, blocks 100 positive chambers 1012 slope 1e9 4054066008 loss 207474485

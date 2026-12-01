@@ -1,0 +1,6 @@
+N 1 j 0 scaled value -2.93990602032321055602766098976e-14 maximum relative error exponent -154 conditioning < 2
+N 1 j 1 scaled value 3.34227794001332056326308254291e-14 maximum relative error exponent -153 conditioning < 3
+N 1 j 2 scaled value 1.01668943806610381682149554436e-14 maximum relative error exponent -152 conditioning < 20
+N 2 j 0 scaled value -5.82175572008702966387633215004e-26 maximum relative error exponent -154 conditioning < 2
+N 2 j 1 scaled value 6.92861806027545671142129532537e-26 maximum relative error exponent -154 conditioning < 3
+N 2 j 2 scaled value 8.22517590525344540399494562236e-27 maximum relative error exponent -152 conditioning < 48

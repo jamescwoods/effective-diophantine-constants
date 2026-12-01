@@ -1,0 +1,12 @@
+14 triples 5 best (14, 16, 21) (np.float64(inf), (2, (1, 1, 1)))
+16 no independent half-grid triple
+20 triples 5 best (10, 12, 15) (np.float64(inf), (2, (1, 1, 1)))
+25 triples 10 best (25, 30, 32) (np.float64(inf), (2, (1, 1, 1)))
+34 triples 3 best (34, 36, 51) (np.float64(inf), (2, (1, 1, 1)))
+42 triples 9 best (21, 24, 28) (np.float64(inf), (2, (1, 1, 1)))
+50 triples 14 best (25, 30, 32) (np.float64(inf), (2, (1, 1, 1)))
+70 triples 32 best (35, 40, 42) (np.float64(4.052931482756165), (27, (13, 14, 14)))
+98 triples 9 best (14, 16, 21) (np.float64(inf), (2, (1, 1, 1)))
+126 triples 13 best (21, 24, 28) (np.float64(inf), (2, (1, 1, 1)))
+145 triples 15 best (145, 162, 174) (np.float64(inf), (2, (1, 1, 1)))
+distinct primitive triples 68 weight profiles per triple 2752

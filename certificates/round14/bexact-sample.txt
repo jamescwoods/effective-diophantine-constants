@@ -1,0 +1,10 @@
+profile (41, 61, 41, 41) 100 aux ()
+1 lcm cutoff 100 deleted 0 square-present 0 quad rel digits capped 139 139
+2 lcm cutoff 200 deleted 0 square-present 0 quad rel digits capped 139 103
+3 lcm cutoff 300 deleted 1 square-present 0 quad rel digits capped 139 --
+4 lcm cutoff 400 deleted 0 square-present 0 quad rel digits capped 139 --
+5 lcm cutoff 500 deleted 1 square-present 0 quad rel digits capped 139 --
+6 lcm cutoff 600 deleted 1 square-present 0 quad rel digits capped 139 --
+7 lcm cutoff 700 deleted 2 square-present 0 quad rel digits capped 139 --
+8 lcm cutoff 800 deleted 0 square-present 0 quad rel digits capped 139 --
+rational row SHA256 27062445f22e8fc89b1b9876ddec0b705b6a7b3974d3af135c40fbd5b9b34cd9

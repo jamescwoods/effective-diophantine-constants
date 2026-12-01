@@ -1,0 +1,4 @@
+3 factors d=15 v=3; n=1..8 Fraction integrality; n=1,2 contour error < 1e-110; threshold 2-adic t=9
+4 factors d=20 v=3; n=1..8 Fraction integrality; n=1,2 contour error < 1e-110; threshold 2-adic t=11
+5 factors d=15 v=4; n=1..8 Fraction integrality; n=1,2 contour error < 1e-110; threshold 2-adic t=12
+35 independent Newton top-coefficient comparisons.

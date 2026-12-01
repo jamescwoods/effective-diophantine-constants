@@ -1,0 +1,8 @@
+2 through 2^2048: |k-m theta| > 1/(2 m^(5/2))
+CF certified log2(m) band 2048 10240 witness bits 10534
+CF certified log2(m) band 10240 51200 witness bits 51494
+CF certified log2(m) band 51200 256000 witness bits 256292
+CF certified log2(m) band 256000 1280000 witness bits 1280294
+CF certified log2(m) band 1280000 6400000 witness bits 6400296
+CF certified log2(m) band 6400000 14788608 witness bits 14788902
+CF certified log2(m) band 14788608 16777216 witness bits 16777511

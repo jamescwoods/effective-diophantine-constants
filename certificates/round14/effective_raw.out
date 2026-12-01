@@ -1,0 +1,20 @@
+Sturm counted 52 interior extrema; upper natural logs of physical maxima per Bn -14635764486 -13618403519 -13594675348 -13587039369 -13584829018 -13581875202 -13584362951 -13585966069 -13584599273 -13581875202 -13583684906 -13586060986 -13589177597 -13581875202 -13581875202 -13638781272 -13582574892 -13582675622 -13581875202 -13583644549 -13581922484 -13581875201 -13582032851 -13581875202 -13581875202 -13581909329 -13592861920 -13599814031 -13595528932 -13603446796 -13629909285 -13581875198 -13612166352 -13589748829 -13581875200 -13581886977 -13581875200 -13581875200 -13581876280 -13595430476 -13587236443 -13605562779 -13642912936 -13639163195 -13581875200 -13581875200 -13581897440 -13581875201 -13581875200 -13582052354 -13582670842 -13584919039 /1e10; coefficient 41985668943 /1e10; endpoint cost 0 /1e10
+raw no-deletion exponent ceil(1e12 mu) = 14513535245481 loss K 255674909
+Euler-product zero-free rectangle and three smoothed-Perron errors checked; psi,theta tail for ln(x)>=2^435.
+far tail pure raw all-height ceil(1e12 mu) = 14513534407957 formal loss K<2^(2^438)
+moderate all-height (new global psi 1+1/8000 with +824) 14518950200 /1e9, K 26778
+standalone all-height 14513967533 /1e9, K 502743
+optimal prefactor 23 sieve denominator 7000 K 1015 raw slope 14519724193 /1e9, endpoint exponent 14519845190 /1e9
+optimal prefactor 24 sieve denominator 9500 K 1240 raw slope 14518094823 /1e9, endpoint exponent 14518168733 /1e9
+n 1 independent 96-point composite Gauss–Legendre, relative digits capped 139 136
+n 1 cutoff 104 rank 4 all deleted []
+n 2 independent 96-point composite Gauss–Legendre, relative digits capped 139 136
+n 2 cutoff 104 rank 4 all deleted []
+n 3 cutoff 106 rank 4 all deleted []
+n 4 cutoff 106 rank 4 all deleted []
+n 5 cutoff 106 rank 4 all deleted []
+n 6 cutoff 108 rank 4 all deleted []
+n 7 cutoff 108 rank 4 all deleted []
+n 8 cutoff 109 rank 4 all deleted []
+128 rational entries SHA256 a720b05eff32a3784f97ff02ca6794919fe89a0d3fff5de3fdb03b44086f4b08
+all 32 rounded mesh moments coincide with exact audit

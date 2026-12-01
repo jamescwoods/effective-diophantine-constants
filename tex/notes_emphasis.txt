@@ -1,0 +1,15 @@
+Phrases set in italics in the appendix: those written between single asterisks in the notes.
+Every other asterisk and every underscore outside mathematics and code is printed literally.
+
+round12/two/ln2.md: The Rhin–Viola method for log 2
+round14/asearch_proof.md: integer
+round14/aexact_grid_proof.md: up
+round14/bsearch_compact_proof.md: only
+round14/bsearch_resonance.md: undeleted
+round16/pure/proof.md: Mathematical Notes; all four rational columns
+round12/floor/equilibrium12.md: Small polynomials with integer coefficients
+round12/floor/dual_floor12.md: integer; arcsine distribution on a closed interval; profile
+round13/logalt/direct_proof.md: actual
+round12/altfive/proof.md: necessary
+round13/logmell/proof.md: Irrationality and nonquadraticity measures for logarithms of algebraic numbers
+round15/prime7/proof.md: entire; arbitrary real; endpoints; actual

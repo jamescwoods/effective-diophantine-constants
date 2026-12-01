@@ -1,0 +1,10 @@
+21 B<=9 near 0 target in ten-millionths 25000 checked 13420 lacks sign proof 0 potentially <=116 0
+54 B<=9 near 0 target in ten-millionths 25000 checked 13420 lacks sign proof 0 potentially <=116 0
+56 B<=9 near 0 target in ten-millionths 25000 checked 13420 lacks sign proof 0 potentially <=116 0
+64 B<=9 near 0 target in ten-millionths 25000 checked 13420 lacks sign proof 0 potentially <=116 0
+21 continuum positive buffer in ten-millionths 150000 pass 1 visited boxes 138885 max depths 61
+54 continuum positive buffer in ten-millionths 120000 pass 1 visited boxes 96833 max depths 65
+56 continuum positive buffer in ten-millionths 400000 pass 1 visited boxes 121133 max depths 51
+64 continuum positive buffer in ten-millionths 4000000 pass 1 visited boxes 68023 max depths 39
+independent analytic mass checks 130
+independent rectangular deletion-mass tests: 735
